@@ -1,0 +1,7 @@
+.DS_Store
+*.bak
+*.bak.*
+*.log
+auth.json
+*.sqlite
+*.sqlite-*

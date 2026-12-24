@@ -1,0 +1,7 @@
+{
+  "plugins": [
+    "superpowers@git+https://github.com/obra/superpowers.git",
+    "@upstash/context7-opencode",
+    "@tarquinen/opencode-dcp@latest"
+  ]
+}
