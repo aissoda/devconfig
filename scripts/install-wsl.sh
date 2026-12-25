@@ -47,6 +47,7 @@ if [[ -e "${OPENCODE_DIR}/opencode.json" || -L "${OPENCODE_DIR}/opencode.json" ]
   rm -f "${OPENCODE_DIR}/opencode.json"
 fi
 install_file "${REPO_ROOT}/opencode/opencode.jsonc" "${OPENCODE_DIR}/opencode.jsonc"
+install_file "${REPO_ROOT}/opencode/dcp.jsonc" "${OPENCODE_DIR}/dcp.jsonc"
 
 for dir in agents commands skills plugins; do
   install_tree "${REPO_ROOT}/opencode/${dir}" "${OPENCODE_DIR}/${dir}"

@@ -10,6 +10,7 @@ logs, sessions, and other runtime state are excluded.
 |---|---|---|
 | Herdr | `herdr/config.toml` | `~/.config/herdr/config.toml` |
 | OpenCode | `opencode/opencode.jsonc` | `~/.config/opencode/opencode.jsonc` |
+| OpenCode DCP config | `opencode/dcp.jsonc` | `~/.config/opencode/dcp.jsonc` |
 | OpenCode agents | `opencode/agents/` | `~/.config/opencode/agents/` |
 | OpenCode commands | `opencode/commands/` | `~/.config/opencode/commands/` |
 | OpenCode skills | `opencode/skills/` | `~/.config/opencode/skills/` |
